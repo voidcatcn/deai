@@ -1,0 +1,7 @@
+interface:
+  display_name: "去 AI 味"
+  short_description: "Research-driven de-AI-flavor editing for CN/EN prose"
+  brand_color: "#2F6B5F"
+  default_prompt: "Use $deai to revise this draft so it reads specific, natural, and authored without inventing facts."
+policy:
+  allow_implicit_invocation: true
