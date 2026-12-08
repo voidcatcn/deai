@@ -36,17 +36,61 @@
 
 ## 安装
 
-把仓库放入 Codex 技能目录：
+### 推荐：skills CLI
+
+适用于 Codex、CodeBuddy、Claude Code、Cursor 等支持 Agent Skills 的代理。
+
+全局安装到 Codex：
 
 ```powershell
-git clone https://github.com/voidcatcn/deai.git "$HOME/.codex/skills/deai"
+npx skills add voidcatcn/deai --skill deai -g -a codex --copy -y
 ```
 
-如果目录已存在，更新后重启 Codex 使技能重新加载：
+更新：
 
 ```powershell
-git -C "$HOME/.codex/skills/deai" pull
+npx skills update -g
 ```
+
+项目级安装会写入 `.agents/skills/deai` 和 `skills-lock.json`，适合随仓库提交：
+
+```powershell
+npx skills add voidcatcn/deai --skill deai -a codex -y
+```
+
+### CodeBuddy
+
+CodeBuddy 也通过 `skills` CLI 安装：
+
+```powershell
+npx skills add voidcatcn/deai --skill deai -g -a codebuddy --copy -y
+```
+
+`skill` npm 包要求仓库内存在 `skills/deai/` 目录；当前仓库是根目录技能，直接使用该包会找不到路径，因此以 `skills` CLI 为准。
+
+### Codex 内置安装器
+
+在 Codex 中直接运行：
+
+```text
+$skill-installer install the skill from voidcatcn/deai at path . as deai
+```
+
+它会安装到 `$CODEX_HOME/skills/deai`。如果目标已存在，先移除旧目录，或改用 `skills` CLI 更新。
+
+### 手动安装
+
+```powershell
+git clone https://github.com/voidcatcn/deai.git "$HOME/.agents/skills/deai"
+```
+
+更新：
+
+```powershell
+git -C "$HOME/.agents/skills/deai" pull
+```
+
+重启 Codex；如果仍未出现，再检查 `~/.agents/skills` 路径和 `SKILL.md` 是否存在。
 
 ## 使用
 
