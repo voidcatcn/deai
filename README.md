@@ -114,6 +114,22 @@ Use $deai to revise this draft. Keep the facts and structure, but remove the gen
 
 要求“只给正文”时，只输出正文。
 
+## 命令模式
+
+审计一篇草稿：
+
+```powershell
+python scripts/deai_audit.py draft.md
+```
+
+输出 13 步改写命令：
+
+```powershell
+python scripts/deai_audit.py --protocol
+```
+
+审计输出只提供风格信号和下一步命令，不是 AI 检测结论。
+
 ## 研究依据
 
 研究笔记见 [`references/research.md`](references/research.md)。核心结论是：“AI 味”通常由高概率表达、人类反馈对齐、模板惯性、语境缺失、跨体裁联想和编辑缺位叠加形成。
@@ -126,8 +142,11 @@ Use $deai to revise this draft. Keep the facts and structure, but remove the gen
 deai/
 ├── SKILL.md                 # 技能入口与工作流
 ├── agents/openai.yaml       # UI 元数据
+├── scripts/
+│   └── deai_audit.py        # 风格信号审计与命令协议
 ├── references/
-│   ├── research.md          # “AI 味”成因与证据边界
+│   ├── research.md          # 论文证据与成因边界
+│   ├── paper-protocol.md    # 13 步改写命令
 │   └── playbook.md          # 模式目录、诊断表和改写示例
 ├── LICENSE                  # CC BY-NC 4.0 官方许可全文
 ├── NOTICE                   # 版权与许可说明
@@ -140,4 +159,4 @@ deai/
 
 完整条款见 [`LICENSE`](LICENSE)。第三方研究、文章和模式目录的著作权归原作者所有；本仓库只做摘要、归纳和评论。
 
-当前版本：`1.0.0`
+当前版本：`1.1.0`

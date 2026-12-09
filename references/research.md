@@ -138,6 +138,17 @@ Kommers 等人提出，AI slop 的原型特征包括：
 
 这三点比“某个词很 AI”更接近问题本质：AI 味常常是**低成本高产量**在语言上的痕迹，而不是模型身份证明。
 
+### 论文证据到改写动作
+
+| 论文 | 可操作结论 | 对应改写动作 |
+| --- | --- | --- |
+| Reinhart et al. (2025), PNAS | 人类与 LLM 在词汇、语法和修辞风格上存在系统性差异；指令微调模型的差异更大 | 不只改词，还要检查修辞结构、段落功能和作者立场 |
+| Jiang & Hyland (2024), Applied Linguistics | ChatGPT 议论文的 3 词 bundles 更刚性、公式化；学生写作包含更多 epistemic stance 和 authorial presence | 删除公式化 bundles，补回明确判断和作者位置 |
+| Zhang & Crosthwaite (2025), IRAL | ChatGPT-3.5 更偏向正式、复杂、技术主题词汇；人类 L2 写作者更多使用个人／社会语境和语境丰富词汇 | 把术语放回具体语境，不把“高级词”当成人味 |
+| González-Arias et al. (2024), Frontiers in Communication | AI 可以加入表面上的主观性标记，但在情境适切性上仍有明显限制 | 加入体裁、读者和语域检查，拒绝跨体裁修辞 |
+
+这些研究支持同一个改写顺序：先处理信息、修辞和立场，再处理词汇与句法。
+
 ## 为什么不能依赖 AI 检测器
 
 - 检测器对改写、标点、空格、模型版本和跨语言迁移都敏感；
@@ -168,5 +179,9 @@ Kommers 等人提出，AI slop 的原型特征包括：
 7. Rettberg, J. W. (2026). *Genre glitches and unexpected promotional phrases as a sign of AI writing.* https://jilltxt.net/genre-glitches-and-unexpected-promotional-phrases-as-a-sign-of-ai-writing/ （编辑观察）
 8. *On the Detectability of LLM-Generated Text: What Exactly Is LLM-Generated Text?* arXiv:2510.20810. https://arxiv.org/abs/2510.20810
 9. *Tropes — AI Writing Pattern Directory.* https://tropes.fyi/directory （社区模式目录，仅作诊断线索）
+10. Reinhart, A., Markey, B., Laudenbach, M., Pantusen, K., Yurko, R., Weinberg, G., & Brown, D. W. (2025). *Do LLMs write like humans? Variation in grammatical and rhetorical styles.* PNAS. https://doi.org/10.1073/pnas.2422455122
+11. Jiang, F. K., & Hyland, K. (2024). *Does ChatGPT Argue Like Students? Bundles in Argumentative Essays.* Applied Linguistics. https://doi.org/10.1093/applin/amae052
+12. Zhang, M., & Crosthwaite, P. (2025). *More human than human? Differences in lexis and collocation within academic essays produced by ChatGPT-3.5 and human L2 writers.* IRAL. https://doi.org/10.1515/iral-2024-0196
+13. González-Arias, C., Chatzikoumi, E., & López-García, X. (2024). *The anthropomorphic pursuit of AI-generated journalistic texts: limits to expressing subjectivity.* Frontiers in Communication. https://doi.org/10.3389/fcomm.2024.1456509
 
 第三方资料的著作权和许可归原作者所有；本文件只做摘要、归纳和评论，不改变原作品许可。

@@ -4,7 +4,7 @@ description: Diagnose and rewrite AI-flavored Chinese or English prose by removi
 license: CC-BY-NC-4.0
 metadata:
   short-description: 研究驱动地去 AI 味改写
-  version: 1.0.0
+  version: 1.1.0
   license-url: https://creativecommons.org/licenses/by-nc/4.0/
 ---
 
@@ -16,7 +16,15 @@ metadata:
 
 默认选择能解决问题的最小改动。原文清楚、具体、有个人声音时，不要为了“去 AI 味”而改坏它。
 
-先读 `references/research.md` 了解成因与证据边界；需要模式清单、诊断表和改写示例时读 `references/playbook.md`。
+先读 `references/research.md` 了解成因与证据边界；需要逐步命令时读 `references/paper-protocol.md`；需要模式清单、诊断表和改写示例时读 `references/playbook.md`。
+
+如果用户提供了稿件路径，且本地存在 `scripts/deai_audit.py`，先运行：
+
+```bash
+python scripts/deai_audit.py <draft>
+```
+
+脚本输出是风格审计线索，不是 AI 判定。
 
 ## 不可违反
 
@@ -98,6 +106,16 @@ metadata:
 4. 不展示长篇思维链，不逐句解释所有微调。
 
 用户要求“只给正文”时，只输出正文。用户要求保留 Markdown、标题、字数或语气时，严格遵守。
+
+## 命令模式
+
+当用户要求“一步一步的命令”“按步骤来”或“不要解释来源”时：
+
+1. 只输出编号命令，不写文献综述和来源说明。
+2. 每条命令写清输入、操作、输出和通过条件。
+3. 默认执行 `references/paper-protocol.md` 的 13 条命令。
+4. 有本地稿件时，先运行 `python scripts/deai_audit.py <draft>`；没有脚本时人工完成同一套检查。
+5. 最后只交付改写稿、3–6 个修改动作和待补事实。
 
 ## 判断标准
 
